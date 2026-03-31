@@ -1,0 +1,114 @@
+[
+  {
+    "business_id": "BIZ-001",
+    "company_name": "Manufacturing Solutions Inc.",
+    "industry": "Light Manufacturing",
+    "naics_code": "332710",
+    "annual_revenue": 8500000,
+    "employee_count": 45,
+    "years_in_business": 12,
+    "risk_factors": {
+      "machinery_operations": "CNC machines, welding equipment",
+      "employee_safety_program": "Comprehensive safety training, monthly meetings",
+      "prior_claims": "1 workers comp claim in past 3 years - $15,000",
+      "certifications": ["ISO 9001", "OSHA 10-hour training"]
+    },
+    "locations": [
+      {
+        "address": "1250 Industrial Blvd, Cleveland, OH 44135",
+        "square_footage": 75000,
+        "building_type": "Steel frame manufacturing facility",
+        "occupancy": "Manufacturing and office"
+      }
+    ],
+    "financial_highlights": {
+      "credit_rating": "Good",
+      "debt_to_equity": 0.35,
+      "working_capital": 2100000
+    }
+  },
+  {
+    "business_id": "BIZ-002", 
+    "company_name": "Tech Innovations LLC",
+    "industry": "Software Development",
+    "naics_code": "541511",
+    "annual_revenue": 12000000,
+    "employee_count": 65,
+    "years_in_business": 8,
+    "risk_factors": {
+      "data_security": "SOC 2 compliant, regular penetration testing",
+      "client_contracts": "SaaS agreements with IP indemnification",
+      "prior_claims": "No claims history",
+      "certifications": ["SOC 2 Type II", "ISO 27001"]
+    },
+    "locations": [
+      {
+        "address": "500 Tech Center Dr, Austin, TX 78759",
+        "square_footage": 35000,
+        "building_type": "Modern office building",
+        "occupancy": "Office and development labs"
+      }
+    ],
+    "financial_highlights": {
+      "credit_rating": "Excellent",
+      "debt_to_equity": 0.15,
+      "working_capital": 3200000
+    }
+  },
+  {
+    "business_id": "BIZ-003",
+    "company_name": "Construction Plus Corp",
+    "industry": "Commercial Construction",
+    "naics_code": "236220",
+    "annual_revenue": 25000000,
+    "employee_count": 125,
+    "years_in_business": 18,
+    "risk_factors": {
+      "project_types": "Office buildings, retail centers, warehouses",
+      "safety_program": "EMR 0.85, comprehensive safety training",
+      "prior_claims": "3 general liability claims past 5 years - total $85,000",
+      "certifications": ["OSHA 30-hour", "LEED certified projects"]
+    },
+    "locations": [
+      {
+        "address": "2100 Construction Way, Phoenix, AZ 85034",
+        "square_footage": 50000,
+        "building_type": "Warehouse and office complex",
+        "occupancy": "Equipment storage, office, shop"
+      }
+    ],
+    "financial_highlights": {
+      "credit_rating": "Good",
+      "debt_to_equity": 0.42,
+      "working_capital": 4800000
+    }
+  },
+  {
+    "business_id": "BIZ-004",
+    "company_name": "Professional Services Group",
+    "industry": "Management Consulting", 
+    "naics_code": "541611",
+    "annual_revenue": 6200000,
+    "employee_count": 28,
+    "years_in_business": 15,
+    "risk_factors": {
+      "service_types": "Strategy consulting, process improvement, IT consulting",
+      "client_profile": "Fortune 500 companies, government contracts",
+      "prior_claims": "1 professional liability claim in 2019 - $45,000 settlement",
+      "certifications": ["PMP certified consultants", "Six Sigma black belts"]
+    },
+    "locations": [
+      {
+        "address": "1000 Business Plaza, Suite 400, Denver, CO 80202",
+        "square_footage": 12000,
+        "building_type": "High-rise office building",
+        "occupancy": "Professional office space"
+      }
+    ],
+    "financial_highlights": {
+      "credit_rating": "Excellent",
+      "debt_to_equity": 0.25,
+      "working_capital": 1800000
+    }
+  }
+]

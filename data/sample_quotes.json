@@ -1,0 +1,126 @@
+[
+  {
+    "quote_id": "Q-2024-001",
+    "carrier": "Acme Insurance Company",
+    "coverage_type": "General Liability Package",
+    "annual_premium": 3250,
+    "limits": {
+      "general_aggregate": "$2,000,000",
+      "occurrence": "$1,000,000",
+      "personal_injury": "$1,000,000"
+    },
+    "deductible": "$1,000",
+    "effective_date": "2024-01-01",
+    "expiration_date": "2025-01-01",
+    "terms": "Standard ISO form with no modifications",
+    "payment_options": ["Annual", "Semi-annual", "Quarterly"]
+  },
+  {
+    "quote_id": "Q-2024-002",
+    "carrier": "Reliable Property Insurance",
+    "coverage_type": "Commercial Property",
+    "annual_premium": 4650,
+    "limits": {
+      "building": "$1,500,000",
+      "contents": "$500,000",
+      "business_income": "$750,000"
+    },
+    "deductible": "$2,500",
+    "effective_date": "2024-01-01", 
+    "expiration_date": "2025-01-01",
+    "terms": "Replacement cost coverage, 12 month indemnity period",
+    "payment_options": ["Annual", "Quarterly"]
+  },
+  {
+    "quote_id": "Q-2024-003",
+    "carrier": "Workers First Insurance", 
+    "coverage_type": "Workers Compensation",
+    "annual_premium": 17890,
+    "limits": {
+      "employers_liability": "$1,000,000",
+      "statutory": "As required by state"
+    },
+    "experience_mod": 0.95,
+    "effective_date": "2024-01-01",
+    "expiration_date": "2025-01-01", 
+    "terms": "Experience rated, dividend eligible",
+    "payment_options": ["Annual", "Monthly"]
+  },
+  {
+    "quote_id": "Q-2024-004",
+    "carrier": "Cyber Shield Solutions",
+    "coverage_type": "Cyber Liability",
+    "annual_premium": 2850,
+    "limits": {
+      "cyber_liability": "$1,000,000",
+      "regulatory_defense": "$250,000",
+      "business_interruption": "$500,000"
+    },
+    "deductible": "$5,000",
+    "effective_date": "2024-01-01",
+    "expiration_date": "2025-01-01",
+    "terms": "Claims made, 60 day extended reporting period",
+    "payment_options": ["Annual", "Semi-annual"]
+  },
+  {
+    "quote_id": "Q-2024-005",
+    "carrier": "Professional Risk Partners",
+    "coverage_type": "Professional Liability",
+    "annual_premium": 4275,
+    "limits": {
+      "professional_liability": "$2,000,000",
+      "aggregate": "$2,000,000"
+    },
+    "deductible": "$2,500",
+    "effective_date": "2024-01-01",
+    "expiration_date": "2025-01-01",
+    "terms": "Claims made with prior acts coverage",
+    "payment_options": ["Annual", "Quarterly"]
+  },
+  {
+    "quote_id": "Q-2024-006",
+    "carrier": "Acme Insurance Company",
+    "coverage_type": "Commercial Auto",
+    "annual_premium": 5450,
+    "limits": {
+      "liability": "$1,000,000",
+      "uninsured_motorist": "$1,000,000",
+      "comprehensive_collision": "ACV"
+    },
+    "deductible": "$500 comprehensive, $1,000 collision",
+    "effective_date": "2024-01-01",
+    "expiration_date": "2025-01-01",
+    "terms": "Fleet of 8 vehicles, GPS tracking discount applied",
+    "payment_options": ["Annual", "Monthly"]
+  },
+  {
+    "quote_id": "Q-2024-007",
+    "carrier": "Professional Risk Partners",
+    "coverage_type": "Directors & Officers",
+    "annual_premium": 3650,
+    "limits": {
+      "directors_officers": "$3,000,000",
+      "entity_coverage": "$3,000,000"
+    },
+    "deductible": "$10,000",
+    "effective_date": "2024-01-01",
+    "expiration_date": "2025-01-01",
+    "terms": "Side A/B/C coverage, bankruptcy coverage included",
+    "payment_options": ["Annual", "Semi-annual"]
+  },
+  {
+    "quote_id": "Q-2024-008",
+    "carrier": "Reliable Property Insurance",
+    "coverage_type": "Equipment Breakdown",
+    "annual_premium": 1250,
+    "limits": {
+      "equipment_breakdown": "$5,000,000",
+      "expediting_expenses": "$100,000"
+    },
+    "deductible": "$2,500",
+    "effective_date": "2024-01-01",
+    "expiration_date": "2025-01-01",
+    "terms": "Covers mechanical, electrical, pressure equipment",
+    "payment_options": ["Annual"]
+  }
+]

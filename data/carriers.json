@@ -1,0 +1,77 @@
+[
+  {
+    "carrier_name": "Acme Insurance Company",
+    "am_best_rating": "A",
+    "specialty_lines": ["General Liability", "Commercial Auto", "Property"],
+    "submission_requirements": {
+      "applications": ["ACORD 125", "ACORD 131"],
+      "supporting_docs": ["Loss runs", "Financial statements", "Safety manual"],
+      "turnaround_time": "5-7 business days"
+    },
+    "typical_appetite": {
+      "industries": ["Manufacturing", "Wholesale", "Retail"],
+      "revenue_range": "$1M - $50M",
+      "location_preference": "US only"
+    }
+  },
+  {
+    "carrier_name": "Reliable Property Insurance", 
+    "am_best_rating": "A+",
+    "specialty_lines": ["Commercial Property", "Business Income", "Equipment Breakdown"],
+    "submission_requirements": {
+      "applications": ["ACORD 140", "Property supplement"],
+      "supporting_docs": ["Property appraisals", "Loss history", "Risk management survey"],
+      "turnaround_time": "3-5 business days"
+    },
+    "typical_appetite": {
+      "industries": ["Technology", "Professional Services", "Light Manufacturing"],
+      "property_values": "$500K - $25M",
+      "location_preference": "Tier 1 markets preferred"
+    }
+  },
+  {
+    "carrier_name": "Workers First Insurance",
+    "am_best_rating": "A-", 
+    "specialty_lines": ["Workers Compensation", "Employers Liability"],
+    "submission_requirements": {
+      "applications": ["ACORD 130", "Experience mod worksheet"],
+      "supporting_docs": ["Payroll records", "Safety programs", "Claims detail"],
+      "turnaround_time": "2-4 business days"
+    },
+    "typical_appetite": {
+      "industries": ["Construction", "Manufacturing", "Healthcare"],
+      "payroll_range": "$500K - $10M",
+      "experience_mod": "0.75 - 1.25 preferred"
+    }
+  },
+  {
+    "carrier_name": "Cyber Shield Solutions",
+    "am_best_rating": "A",
+    "specialty_lines": ["Cyber Liability", "Technology E&O", "Privacy Liability"],
+    "submission_requirements": {
+      "applications": ["Cyber security questionnaire", "IT assessment"],
+      "supporting_docs": ["Network diagram", "Incident response plan", "Security policies"],
+      "turnaround_time": "7-10 business days"
+    },
+    "typical_appetite": {
+      "industries": ["Technology", "Healthcare", "Financial Services"],
+      "revenue_range": "$2M - $100M",
+      "security_requirements": "Multi-factor authentication required"
+    }
+  },
+  {
+    "carrier_name": "Professional Risk Partners",
+    "am_best_rating": "A+",
+    "specialty_lines": ["Professional Liability", "D&O", "EPLI"],
+    "submission_requirements": {
+      "applications": ["Professional liability app", "Management questionnaire"],
+      "supporting_docs": ["Resumes", "Client contracts", "Claims history"],
+      "turnaround_time": "5-8 business days"
+    },
+    "typical_appetite": {
+      "industries": ["Consulting", "Architecture", "Legal", "Accounting"],
+      "revenue_range": "$1M - $25M",
+      "experience_required": "Minimum 5 years in practice"
+    }
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "policy_id": "GL-2024-001",
+    "carrier": "Acme Insurance Company",
+    "policy_type": "General Liability",
+    "extracted_text": "COMMERCIAL GENERAL LIABILITY COVERAGE PART\n\nPOLICY NUMBER: GL-2024-001\nNAMED INSURED: Manufacturing Solutions Inc.\nPOLICY PERIOD: 01/01/2024 to 01/01/2025\n\nCOVERAGE LIMITS:\nGeneral Aggregate Limit: $2,000,000\nProducts-Completed Operations Aggregate: $2,000,000\nEach Occurrence Limit: $1,000,000\nPersonal & Advertising Injury: $1,000,000\nMedical Expense Limit: $10,000\n\nDEDUCTIBLE: $1,000 per claim\n\nANNUAL PREMIUM: $3,450\n\nEXCLUSIONS:\n- Professional liability\n- Cyber liability\n- Employment practices\n- Pollution liability",
+    "coverage_details": {
+      "general_aggregate": "$2,000,000",
+      "occurrence_limit": "$1,000,000",
+      "deductible": "$1,000",
+      "annual_premium": "$3,450"
+    }
+  },
+  {
+    "policy_id": "PROP-2024-002", 
+    "carrier": "Reliable Property Insurance",
+    "policy_type": "Commercial Property",
+    "extracted_text": "COMMERCIAL PROPERTY COVERAGE\n\nPOLICY NUMBER: PROP-2024-002\nNAMED INSURED: Tech Innovations LLC\nPOLICY PERIOD: 03/15/2024 to 03/15/2025\n\nBUILDING COVERAGE: $1,500,000\nBUSINESS PERSONAL PROPERTY: $500,000\nBUSINESS INCOME: $750,000\nEXTRA EXPENSE: $250,000\n\nDEDUCTIBLE: $2,500 all perils except windstorm $10,000\n\nANNUAL PREMIUM: $4,875\n\nSPECIAL CONDITIONS:\n- Earthquake coverage excluded\n- Flood coverage requires separate policy\n- Equipment breakdown included\n- Ordinance or law coverage: $100,000",
+    "coverage_details": {
+      "building_limit": "$1,500,000",
+      "bpp_limit": "$500,000", 
+      "deductible": "$2,500",
+      "annual_premium": "$4,875"
+    }
+  },
+  {
+    "policy_id": "WC-2024-003",
+    "carrier": "Workers First Insurance",
+    "policy_type": "Workers Compensation",
+    "extracted_text": "WORKERS COMPENSATION AND EMPLOYERS LIABILITY\n\nPOLICY NUMBER: WC-2024-003\nNAMED INSURED: Construction Plus Corp\nPOLICY PERIOD: 06/01/2024 to 06/01/2025\n\nSTATUTORY WORKERS COMPENSATION: As required by law\nEMPLOYERS LIABILITY LIMITS:\nBodily Injury by Accident: $1,000,000 each accident\nBodily Injury by Disease: $1,000,000 policy limit\nBodily Injury by Disease: $1,000,000 each employee\n\nESTIMATED ANNUAL PAYROLL: $2,500,000\nRATES BY CLASSIFICATION:\n8810 Carpentry: $4.25 per $100 payroll\n5537 Concrete Work: $8.90 per $100 payroll\n\nESTIMATED PREMIUM: $18,750\n\nEXCLUSIONS:\n- Independent contractors without certificates\n- Work outside continental United States",
+    "coverage_details": {
+      "employers_liability": "$1,000,000",
+      "estimated_payroll": "$2,500,000",
+      "estimated_premium": "$18,750"
+    }
+  }
+]
